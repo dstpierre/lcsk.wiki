@@ -17,4 +17,5 @@ This is the documentation for LCSK (LiveChat Starter Kit).
   * [[Accepting chat and inviting visitor to chat|accepting-chat]]
 1. **Agent commands**
   * [[Add, modify and delete command|base-commands]]
+  * [[Transferring chat to another agent|transfer-command]]
   * [[Use custom command|custom-command]]
