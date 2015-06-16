@@ -14,6 +14,6 @@ ex:
 
 When you type `/greet` the phrase will be sent to the visitor.
 
-You can create preset phrases and use the /edit and /del command to manage them. 
+You can create preset phrases and use the `/edit` and `/del` command to manage them. 
 
-Use the /list to view the list of existing commands.
+Use the `/list` to view the list of existing commands.
