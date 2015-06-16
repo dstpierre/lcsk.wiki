@@ -1,6 +1,6 @@
 # Accepting chat request and inviting visitor to chat
 
-As soon as an agent is online the visitor chat box will switch to an online state. The title of the chat box will change from _We're not online_ to _Chat with us_, [[you can customize those text and lots of other settings here|customize-chatbox]].
+As soon as an agent is online the visitor chat box will switch to an online state. The title of the chat box will change from _We're not online_ to _Chat with us_, [[you can customize this text and lots of other settings here|customize-chatbox]].
 
 ### Accepting chat request
 
