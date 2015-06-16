@@ -12,7 +12,7 @@ ex:
 /add greet Hello, I'm Dominic, how can I help you today?
 ```
 
-When you type /greet the phrase will be sent to the visitor.
+When you type `/greet` the phrase will be sent to the visitor.
 
 You can create preset phrases and use the /edit and /del command to manage them. 
 
