@@ -10,7 +10,7 @@ When you first install LCSK you need to set an admin and an agent password in th
 
 **You can have multiple agents**
 
-Everyone of the agent share the same password and their username will be used when posting messages. For example, if you plan on having two agents, Bob and Mary they would login with the following credentials:
+Everyone who plays the role of an agent share the same password. Their username will be used when posting messages. For example, if you plan on having two agents, Bob and Mary they would login with the following credentials:
 
 username: Bob or Mary
 pass: _The agent password you've set_
